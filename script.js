@@ -5,7 +5,7 @@ function makeid(l) {
 
 	for (var i = 0; i < l; i++) {
 		res += char_list.charAt(
-			Math.florr(
+			Math.floor(
 			Math.random*char_list.length
 				)
 		)
